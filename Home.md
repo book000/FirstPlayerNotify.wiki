@@ -1,1 +1,2 @@
-- [Usage](Usage)
+- [初期設定 (Setup)](Setup)
+- [使い方 (Usage)](Usage)
